@@ -2,6 +2,12 @@
 
 A discrete-event simulation of a ride-hailing system (drivers and riders on a 2D map). The project is organised into packages for simulation logic, metrics (KPIs), and plotting.
 
+## Quick Start
+
+Go to the [main.ipynb](main.ipynb) notebook for a quick start.
+
+Brief set up instructions are supplied in the notebook.
+
 ## Repository structure
 
 - **Simulation/** — Core discrete-event engine: entities (Driver, Rider), system state, event calendar, and main simulation loop. See [Simulation/README.md](Simulation/README.md).
