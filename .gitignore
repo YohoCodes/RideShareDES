@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+
+# Virtual Environments
+# Python
+*/__pycache__/
+
+# Virtual Environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Isaac personal workbook
+workbook.ipynb
+
+~$drivers.xlsx
+~$riders.xlsx
+rw.py
+rw.ipynb
+
+
+Simulation_Project_1_Report/
